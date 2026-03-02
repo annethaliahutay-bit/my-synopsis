@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anne Thalia R. Duque</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cerise:wght@600;700&family=Baloo+2:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    background-color: #fff5f7;
+    font-family: 'Cerise', sans-serif;
+    color: #DE3163;
+    scroll-behavior: smooth;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    background-color:#DE3163;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffe5ec;
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* Button */
+.hero button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    background: #D2042D;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #a10324;
+}
+
+/* Sections */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Solid Content Boxes */
+.box {
+    background-color: #ffffff;
+    padding: 35px 30px;
+    border-radius: 20px;
+    max-width: 800px;
+    margin: 40px auto;
+    text-align: left;
+    border: 3px solid #D2042D;
+}
+
+/* Section Titles */
+section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #D2042D;
+}
+
+/* Big Section Image */
+.section-image {
+    width: 100%;
+    max-width: 700px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin: 20px auto;
+    display: block;
+    border: 3px solid #D2042D;
+}
+
+/* Lists */
+ul {
+    padding-left: 40px;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #D2042D;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Song */
+.song-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 25px;
+    background: #D2042D;
+    color: white;
+    text-decoration: none; /* Make it look like a button */
+    font-weight: 600;
+    transition: 0.3s ease;
+    cursor: pointer;        /* Ensures it's clickable */
+}
+
+.song-btn:hover {
+    background: #a10324;
+    transform: scale(1.05);
+}
+
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#prep">Likes & Dislikes</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#photos">Friends & Family</a>
+    <a href="#prom">PROM NIGHT</a>
+    <a href="#goals">Goals</a>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <h1>Welcome</h1>
+    <p>This is Anne's Synopsis🍒</p>
+    <button onclick="document.getElementById('prep').scrollIntoView({behavior:'smooth'});">
+        See Likes & Dislikes
+    </button>
+</section>
+
+<!-- Likes & Dislikes -->
+<section id="prep">
+    <div class="box">
+        <h2>I love lots💓💓</h2>
+
+        <!-- Change this image anytime -->
+        <img src="part 1.png" class="section-image" alt="Likes Image">
+
+        <ul>
+            <li>Music 🎵🎶🎧</li>
+            <li>Books 📚</li>
+            <li>My mama always :))</li>
+            <li>Animals🐕🐈 (especially Dogs and Cats).</li>
+            <li>I LOVE MUSICALS</li>
+            <li>Sushiiiii🍣</li>
+            <li>Tennis 🎾</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Hobbies -->
+<section id="hobbies">
+    <div class="box">
+        <h2>MY HOBBIES🎾📚</h2>
+
+        <!-- Change this image anytime -->
+        <img src="hobbies.png" class="section-image" alt="Hobbies Image">
+
+        <ul>
+            <li>Watching the AO tournaments 🎾🎾</li>
+            <li>READINGGGG, Lots of reading.</li>
+            <li>Baking cookies, brownies, and muffins. My MOST FAVORITE is making banana bread.</li>
+            <li>I do paintingss.</li>
+            <li>I take pictures as well</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Friends & Family -->
+<section id="photos">
+    <div class="box">
+        <h2>Friends & Family</h2>
+
+        <!-- Change this image anytime -->
+        <img src="part 2.png" class="section-image" alt="Friends and Family Image">
+
+        <ul>
+            <li>My family👨‍👩‍👧‍👦</li>
+            <li>My friends🫂</li>
+            <li>My dogs🐕💓</li>
+            <li>My section🫂🫂💓</li>
+       </ul>
+    </div>
+</section>
+
+<!-- PROM NIGHT -->
+<section id="prom">
+    <div class="box">
+        <h2>✨MY PROM NIGHT S.Y 25-26✨</h2>
+
+        <!-- Change this image anytime -->
+        <img src="part 3.png" class="section-image" alt="PROM NIGHT Image">
+
+        <ul>
+            <li>I had a lot of fun.</li>
+            <li>Danced and took a lot of pictures with friends.</li>
+            <li>Last Promenade with SPS, but it surely was memorable. :((</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Goals -->
+<section id="goals">
+    <div class="box">
+        <h2>My goalss</h2>
+        <ul>
+            <li>Improve my time scheduling.</li>
+            <li>Achieving my dreams.</li>
+            <li>Staying consistent to my studies.</li>
+            <li>Having fun with friends and family, always.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Song Link -->
+<section id="song-link" style="text-align:center; padding:30px 20px;">
+    <a href="https://open.spotify.com/track/6XXKB32Om6WuXg3uEWwTob" target="_blank" class="song-btn">
+        🎵 My Favorite Song
+    </a>
+
+
+
+<!-- Footer -->
+<footer>
+    © 2026 Thalia
+</footer>
+
+</body>
+</html>
